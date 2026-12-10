@@ -1,4 +1,4 @@
-# Neovim editor core
+# vimwok-editor-core
 
 A Lua API for opening files, focusing valid buffer handles, saving buffers, and checking project and large-file policies. Add the package to Neovim's runtime path and load `require("nvim_editor_core")`. A profile can supply providers through `setup(opts)`.
 
